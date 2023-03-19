@@ -10,7 +10,7 @@
 <p align="center">
   <img src="https://github.com/rajatchaple/ecen5833_s22_lpedt_project/tree/main/images/Optical%20Rotary%20encoder%203.jpg" alt="Cubit Assembly" width="300"/>
 </p>
-
+[[/images/ultrasonic.jpg|My Imag2e]]
 [[/images/magnetIc_encoder.png|My Image]]
 
 
