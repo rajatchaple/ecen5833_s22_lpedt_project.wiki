@@ -11,7 +11,7 @@
   <img src="https://github.com/rajatchaple/ecen5833_s22_lpedt_project/tree/main/images/Optical%20Rotary%20encoder%203.jpg" alt="Cubit Assembly" width="300"/>
 </p>
 
-[[/images/ultrasonic.jpg|ultrasonic]]
+[[/images/magnetIc_encoder.png|My Image]]
 
 
 - However, the encoder has a drawback that it can only provide accurate number of pulses upto 120 rpm. The requirement for the application was 720 rpm. So, we decided to use a magnetic encoder. Which can support accurate number of pulses upto 28000 rpm.
