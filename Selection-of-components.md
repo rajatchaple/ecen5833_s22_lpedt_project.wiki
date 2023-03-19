@@ -26,3 +26,22 @@ LV-EZ4 Maxbotix Ultrasonic Rangefinder provides very short to long-range detecti
   <img src="https://github.com/rajatchaple/ecen5833_s22_lpedt_project/blob/main/images/ultrasonic.jpg" alt="alt text" width="200">
 </p>
 
+
+--------------------------------------
+
+## MCU selection:
+- The MCU should be able to support the sensors and should be able to communicate with the sensors. Also, it should have BLE support along with energy efficient sleep modes.
+- The MCU, we went ahead with Silicon lab's EFR32BG13P732F512
+- The MCU has 512KB of flash memory and 64KB of RAM. It has 2.4GHz radio and supports BLE 5.0. 
+- Also, Silicon Labs has a very good support for the EFR32BG13P732F512. It has a very good documentation and has a very good support for the community.
+
+--------------------------------------
+
+LCD selection:
+- The LCD should be able to display the data from the sensors. It should be easily available in the market. It should consume less power.
+- There are very few LCDs in the market which support these requirements. SHARP memory LCDs are cross of e-ink display and traditional LCDs hence consume less power.
+[display module](https://www.adafruit.com/product/3502)
+
+<p align="center">
+  <img src="https://github.com/rajatchaple/ecen5833_s22_lpedt_project/tree/main/images/lcd.jpg" alt="Cubit Assembly" width="200"/>
+</p>
