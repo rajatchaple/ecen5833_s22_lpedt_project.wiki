@@ -7,11 +7,10 @@
 ## Rotary encoder
 - Encoders shall provide displacement information of the axis. The encoder should be able to provide accurate number of pulses for the given rpm of the axis.
 - One easy choice of encoder is the optical encoder. It is easy to use and can be interfaced with the controller using 2 digital pins. This is easily found in mouse scroll wheel.
-<p align="center">
-  <img src="https://github.com/rajatchaple/ecen5833_s22_lpedt_project/tree/main/images/Optical%20Rotary%20encoder%203.jpg" alt="Cubit Assembly" width="300"/>
-</p>
+
 [[/images/ultrasonic.jpg|My Imag2e]]
 [[/images/magnetIc_encoder.png|My Image]]
+
 ![alt text](https://github.com/rajatchaple/ecen5833_s22_lpedt_project/blob/main/images/ultrasonic.jpg)
 
 
