@@ -8,13 +8,13 @@
 - Encoders shall provide displacement information of the axis. The encoder should be able to provide accurate number of pulses for the given rpm of the axis.
 - One easy choice of encoder is the optical encoder. It is easy to use and can be interfaced with the controller using 2 digital pins. This is easily found in mouse scroll wheel.
 <p align="center">
-  <img src="https://github.com/rajatchaple/ecen5833_s22_lpedt_project/blob/main/images/Optical%20Rotary%20encoder%203.jpg" alt="alt text" width="400">
+  <img src="https://github.com/rajatchaple/ecen5833_s22_lpedt_project/blob/main/images/Optical%20Rotary%20encoder%203.jpg" alt="rotary encoder" width="400">
 </p>
 
 - However, the encoder has a drawback that it can only provide accurate number of pulses upto 120 rpm. The requirement for the application was 720 rpm. So, we decided to use a magnetic encoder. Which can support accurate number of pulses upto 28000 rpm.
 
 <p align="center">
-  <img src="https://github.com/rajatchaple/ecen5833_s22_lpedt_project/blob/main/images/magnetIc_encoder.png" alt="alt text" width="200">
+  <img src="https://github.com/rajatchaple/ecen5833_s22_lpedt_project/blob/main/images/magnetIc_encoder.png" alt="magnetic encoder" width="200">
 </p>
 
 
@@ -23,7 +23,7 @@ LV-EZ4 Maxbotix Ultrasonic Rangefinder provides very short to long-range detecti
 
 
 <p align="center">
-  <img src="https://github.com/rajatchaple/ecen5833_s22_lpedt_project/blob/main/images/ultrasonic.jpg" alt="alt text" width="200">
+  <img src="https://github.com/rajatchaple/ecen5833_s22_lpedt_project/blob/main/images/ultrasonic.jpg" alt="ultrasonic" width="200">
 </p>
 
 
@@ -43,5 +43,5 @@ LCD selection:
 [display module](https://www.adafruit.com/product/3502)
 
 <p align="center">
-  <img src="https://github.com/rajatchaple/ecen5833_s22_lpedt_project/tree/main/images/lcd.jpg" alt="Cubit Assembly" width="200"/>
+  <img src="https://github.com/rajatchaple/ecen5833_s22_lpedt_project/tree/main/images/lcd.jpg" alt="LCD" width="200"/>
 </p>
