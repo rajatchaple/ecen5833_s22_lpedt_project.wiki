@@ -43,5 +43,5 @@ LCD selection:
 [display module](https://www.adafruit.com/product/3502)
 
 <p align="center">
-  <img src="https://github.com/rajatchaple/ecen5833_s22_lpedt_project/tree/main/images/lcd.jpg" alt="LCD" width="200"/>
+  <img src="https://github.com/rajatchaple/ecen5833_s22_lpedt_project/blob/main/images/lcd.jpg" alt="LCD" width="200"/>
 </p>
