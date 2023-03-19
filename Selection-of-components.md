@@ -12,6 +12,7 @@
 </p>
 [[/images/ultrasonic.jpg|My Imag2e]]
 [[/images/magnetIc_encoder.png|My Image]]
+![alt text](https://github.com/rajatchaple/ecen5833_s22_lpedt_project/blob/main/images/ultrasonic.jpg)
 
 
 - However, the encoder has a drawback that it can only provide accurate number of pulses upto 120 rpm. The requirement for the application was 720 rpm. So, we decided to use a magnetic encoder. Which can support accurate number of pulses upto 28000 rpm.
