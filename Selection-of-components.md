@@ -14,7 +14,7 @@
 - However, the encoder has a drawback that it can only provide accurate number of pulses upto 120 rpm. The requirement for the application was 720 rpm. So, we decided to use a magnetic encoder. Which can support accurate number of pulses upto 28000 rpm.
 
 <p align="center">
-  <img src="https://github.com/rajatchaple/ecen5833_s22_lpedt_project/blob/main/images/magnetIc_encoder.png)" alt="alt text" width="200">
+  <img src="https://github.com/rajatchaple/ecen5833_s22_lpedt_project/blob/main/images/magnetIc_encoder.png" alt="alt text" width="200">
 </p>
 
 
@@ -23,6 +23,6 @@ LV-EZ4 Maxbotix Ultrasonic Rangefinder provides very short to long-range detecti
 
 
 <p align="center">
-  <img src="https://github.com/rajatchaple/ecen5833_s22_lpedt_project/blob/main/images/ultrasonic.jpg)" alt="alt text" width="200">
+  <img src="https://github.com/rajatchaple/ecen5833_s22_lpedt_project/blob/main/images/ultrasonic.jpg" alt="alt text" width="200">
 </p>
 
