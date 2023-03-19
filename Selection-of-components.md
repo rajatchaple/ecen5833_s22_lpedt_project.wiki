@@ -9,6 +9,8 @@
 - One easy choice of encoder is the optical encoder. It is easy to use and can be interfaced with the controller using 2 digital pins. This is easily found in mouse scroll wheel.
 
 [[/images/ultrasonic.jpg|My Imag2e]]
+
+
 [[/images/magnetIc_encoder.png|My Image]]
 
 ![alt text](https://github.com/rajatchaple/ecen5833_s22_lpedt_project/blob/main/images/ultrasonic.jpg)
