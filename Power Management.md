@@ -26,18 +26,3 @@
 - Studied reference design in [bq25570 user guide](https://www.ti.com/lit/ug/sluuaa7a/sluuaa7a.pdf?ts=1644694996855&ref_url=https%253A%252F%252Fwww.ti.com%252Fproduct%252FBQ25570) in order to understand PMIC circuitry for our application.
 
 - Also, used [calculator](https://www.ti.com/product/BQ25570#design-tools-simulation) provided by TI on BQ25570 data sheet, product information and support | TI.com to calculate Resistor values.
-
-
-### PMIC Simulation and Bulk capacitance
-- In order to simulate Power management unit in LTSpice, we did not find the exact part number
-- Combination of boost circuitry and LT8604 was used to simulate as these parts were matching with bq25570 specs.
-Figure 16 Calculating Bulk capacitor value
-Below simulation showed that there is need of 100uF bulk capacitor.
-<p align="center">
-  <img src="https://github.com/rajatchaple/ecen5833_s22_lpedt_project/blob/main/images/ltspice.png" alt="simulation circuit" width="200"/>
-</p>
-- Addition of bulk capacitor restricts minimum voltage of the system at 3.15v. This satisfies requirements for all peripherals and the controller.
-
-<p align="center">
-  <img src="https://github.com/rajatchaple/ecen5833_s22_lpedt_project/blob/main/images/ltspice_graph.png" alt="simulation" width="200"/>
-</p>
